@@ -35,11 +35,6 @@ Step 12: Generate Summary Report
 
 ## Program
 ```
-# ============================================================
-# NETFLIX SHOWS & MOVIES ANALYSIS
-# Name: MERLIN M
-# Reg.No: 212225240084
-# ============================================================
 
 import pandas as pd
 
